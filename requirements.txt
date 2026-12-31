@@ -1,0 +1,6 @@
+fastapi[standard]
+pytest
+httpx
+python-multipart
+pypdf
+python-docx
